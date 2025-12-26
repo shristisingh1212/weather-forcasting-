@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Weather Forecast</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1 class="heading">WEATHER FORECAST</h1>
+  <!-- Login Form Section -->
+  <section id="login-section" class="login-section">
+    <h2>Login</h2>
+    <form id="login-form" action="login.php" method="POST">
+      <input type="text" name="email" id="email" placeholder="email" />
+      <input type="password" name="password" id="password" placeholder="Password" />
+      <button type="submit" onclick ="window.location.href='login.html'" >Log In</button>
+      <button  type="button" onclick ="window.location.href='Signup.html'" >Sign up</button>
+      <p id="login-error" style="display: none; color: red;">❌ Invalid login. Try again.</p>
+    </form>
+  </section>
+
+  <!-- Weather Info Section -->
+  <section id="weather-section" class="hero" style="display: none;">
+    <div class="hero-text">
+      <h1 class="main-heading">Weather Forecasting</h1>
+      <p id="weather-info">Getting your location and weather info...</p>
+      <button class="read-more" onclick="getWeather()">Refresh</button>
+    </div>
+    <div class="hero-image">
+      <img id="weather-icon" src="" alt="Weather Icon" />
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

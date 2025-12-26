@@ -1,0 +1,64 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #f5a8c1, #9b59b6);
+  min-height: 100vh;
+  color: white;
+}
+
+.Signup-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  text-align: center;
+  padding: 20px;
+}
+
+.Signup-section h2 {
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+#Signup-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  width: 100%;
+  max-width: 300px;
+}
+
+#Signup-form input {
+  padding: 12px;
+  font-size: 16px;
+  border: none;
+  border-radius: 10px;
+  outline: none;
+}
+
+#Signup-form button {
+  padding: 12px;
+  font-size: 16px;
+  border: none;
+  border-radius: 10px;
+  background: rgba(255, 255, 200, 0.8);
+  color: black;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+#Signup-form button:hover {
+  background: rgba(255, 255, 100, 0.9);
+}
+
+#Signup-error {
+  color: #ff4c4c;
+  margin-top: 10px;
+  display: none;
+}

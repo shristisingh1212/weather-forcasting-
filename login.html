@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Weather App</title>
+  <link rel="stylesheet" href="login.css" />
+</head>
+<body>
+  <section class="hero">
+    <div class="hero-text">
+      <h1>WEATHER FORECAST</h1>
+      <p id="weather-info">Getting your location and weather info...</p>
+    </div>
+
+    <div class="weather-card">
+      <div class="search-bar">
+        <input type="text" id="cityInput" placeholder="Enter City" />
+        <button onclick="getWeather()">🔍</button>
+      </div>
+
+      <div class="day-select">
+        <label for="daySelect"><b>Select Day:</b></label>
+        <select id="daySelect">
+          <option value="today">Today</option>
+          <option value="tomorrow">Tomorrow</option>
+          <option value="yesterday">Yesterday</option>
+        </select>
+      </div>
+
+      <div class="weather-info">
+        <img
+          src="http://www.pngmart.com/files/12/Sun-And-Cloud-PNG-Pic.png"
+          alt="Weather Icon"
+          class="weather-icon"
+        />
+        <h1 id="temperature">--°C</h1>
+        <p id="condition">--</p>
+      </div>
+
+      <div class="details">
+        <p><span id="humidity">--</span><b>% Humidity</b></p>
+        <p><span id="windSpeed">--</span><b> Km/H Wind Speed</b></p>
+      </div>
+    </div>
+
+    <a href="index.html" class="btn">back to home</a>
+  </section>
+
+  <script src="login.js"></script>
+</body>
+</html>
